@@ -4,7 +4,7 @@ import pickle
 import numpy as np
 
 # Load the trained model
-with open('random_forest_regressor_model.pkl', 'rb') as file:
+with open('random_forest_model.pkl', 'rb') as file:
     model = pickle.load(file)
 
 # Load the label encoders
